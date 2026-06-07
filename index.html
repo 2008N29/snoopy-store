@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIENDA MUNDO NIVA</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:#ffcc00;
+    color:#222;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    margin-left:25px;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+    height:80vh;
+    background:url('https://i.pinimg.com/736x/93/66/e4/9366e4008dc0acc9fe93fdfac3ceb25f.jpg')
+    center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(255,255,255,0.85);
+    padding:40px;
+    border-radius:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ffcc00;
+    color:#222;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#ffd93d;
+}
+
+/* PRODUCTOS */
+
+.section-title{
+    text-align:center;
+    margin:50px 0 30px;
+    font-size:2rem;
+}
+
+.products{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#ff8800;
+    font-size:1.4rem;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.buy{
+    width:100%;
+    background:#ffcc00;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.buy:hover{
+    background:#ffd93d;
+}
+
+/* OFERTAS */
+
+.offer{
+    width:90%;
+    margin:60px auto;
+    background:#ffcc00;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.offer h2{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Snoopy Store</div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Bienvenido a Snoopy Store</h1>
+        <p>Encuentra los mejores articulos inspirados en Snoopy.</p>
+        <button class="btn">Comprar Ahora</button>
+    </div>
+
+</section>
+
+<h2 class="section-title">Productos Destacados</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/5c/9e/25/5c9e2563266fa270921da97badbea190.jpg" alt="">
+        <div class="card-content">
+            <h3>Mochila Snoopy</h3>
+            <p>Mochila escolar con diseno exclusivo.</p>
+            <div class="price">$799 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/75/a7/92/75a792dd18e0e3fe458c8a8f4a9d88cb.jpg" alt="">
+        <div class="card-content">
+            <h3>Espejo De Snoopy</h3>
+            <p>Diseno basico.</p>
+            <div class="price">$2000 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/9c/7a/77/9c7a77eee43006cae02b5fdfafb00836.jpg" alt="">
+        <div class="card-content">
+            <h3>Peluche Gigante Snoopy</h3>
+            <p>Suave y perfecto para coleccionar.</p>
+            <div class="price">$3470 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/1200x/b4/66/2f/b4662ff0f7ab880433ca35b01eb9af8d.jpg" alt="">
+        <div class="card-content">
+            <h3>Platos de Snoopy</h3>
+            <p>Ideal para fans.</p>
+            <div class="price">$1130 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+	
+	 <div class="card">
+        <img src="https://i.pinimg.com/736x/1f/4e/8d/1f4e8d37a06d9defa5e119bf150d8db2.jpg" alt="">
+        <div class="card-content">
+            <h3>Maleta de Snoopy</h3>
+            <p>Ideal para viajar.</p>
+            <div class="price">$2000 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+	
+	 <div class="card">
+        <img src="https://i.pinimg.com/736x/e8/07/fc/e807fc8159b0fdd05eb57538890f40d7.jpg" alt="">
+        <div class="card-content">
+            <h3>Brasalete de Snoopy</h3>
+            <p>Ideal para viajar.</p>
+            <div class="price">$1600 MXN</div>
+            <button class="buy">Agregar al carrito</button>
+        </div>
+    </div>
+
+</div>
+
+<section class="offer">
+    <p> TIENDA CREADA POR JASIBE IVANA RODRIGUEZ ROCANDIO DEL GRUPO 1.2 </p>
+    <p>**Snoopy Store** es una tienda tematica dedicada a la venta de productos inspirados en **Snoopy**, como peluches, mochilas, tazas, ropa y accesorios. Su objetivo es ofrecer articulos de calidad para los fanaticos de Snoopy y brindar una experiencia de compra sencilla y agradable.
+</p>
+</section>
+
+<footer>
+    <p>Snoopy Store 2026</p>
+    <p>Articulos para los verdaderos fans de Snoopy.</p>
+</footer>
+
+</body>
+</html>
